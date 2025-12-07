@@ -1,0 +1,26 @@
+
+
+
+compteur = 0;       //  variable sans $ (erreur lexicale)
+
+while ($compteur < 5   //  parenthèse fermante manquante
+    $compteur = $compteur + 1   // point-virgule manquant
+
+$val@ = 10            // identifiant contenant un caractère interdit
+
+while ($val@ > 2) {   //erreur lexicale dans l’identifiant
+    compteur++        
+}                     //  manque point-virgule après compteur++
+
+$3nombre = 7          // variable commençant par un chiffre
+
+while ($3nombre > 0)) //  double parenthèse fermante + identifiant invalide
+{
+    $3nombre--        //manque point-virgule
+}
+
+function $test( {      //  parenthèses incorrectes
+    $x = 5
+}                     //  point-virgules manquants + syntaxe invalide
+
+?>
